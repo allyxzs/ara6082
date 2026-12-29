@@ -1,0 +1,10 @@
+name: ara6082
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Urban History & Heritage Organizer — Registry of monuments and historic plaques (ARA 6082, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6082:
+    main: src/main.cr
