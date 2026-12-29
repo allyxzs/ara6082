@@ -1,0 +1,33 @@
+{
+ "n": 6082,
+ "name": "Urban History & Heritage Organizer",
+ "function": "Registry of monuments and historic plaques",
+ "palette": "#64d8cb",
+ "layout": "plaque-grid",
+ "port": 60820,
+ "defaults": [
+  80.0,
+  32.0,
+  6.0,
+  5.0
+ ],
+ "result": [
+  48.0,
+  9.6,
+  62.0,
+  40.0
+ ],
+ "inputs": [
+  "Monuments & plaques to register",
+  "Already registered",
+  "Registered per week",
+  "Weeks of registering"
+ ],
+ "outputs": [
+  "Still to register",
+  "Needed per week",
+  "Projected registered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"22\" y=\"30\" width=\"76\" height=\"56\" rx=\"10\" fill=\"none\" stroke=\"#64d8cb\" stroke-width=\"6\"/><path d=\"M36 50 h48 M36 66 h34\" stroke=\"#64d8cb\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M60 86 v14 M44 104 h32\" stroke=\"#64d8cb\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
